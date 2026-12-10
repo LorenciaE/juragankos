@@ -13,16 +13,16 @@ app.use(express.urlencoded({ extended: true }));
 require('./config/database.js');
 
 // Import routes
-const roomRoutes = require('./routes/roomRoutes');
-const expenseRoutes = require('./routes/expenseRoutes');
-const tenantRoutes = require('./routes/tenantRoutes');
-const paymentRoutes = require('./routes/paymentRoutes');
-
+const kamarRoutes = require('./routes/KamarRoutes.js');
+const pengeluaranRoutes = require('./routes/PengeluaranRoutes.js');
+const penyewaRoutes = require('./routes/PenyewaRoutes.js');
+const pembayaranRoutes = require('./routes/PembayaranRoutes.js');
+ 
 // Register routes
-app.use('/api/rooms', roomRoutes);
-app.use('/api/expenses', expenseRoutes);
-app.use('/api/tenants', tenantRoutes);
-app.use('/api/payments', paymentRoutes);
+app.use('/api/rooms', kamarRoutes);
+app.use('/api/expenses', pengeluaranRoutes);
+app.use('/api/tenants', penyewaRoutes);
+app.use('/api/payments', pembayaranRoutes);
 
 app.get('/', (req, res) => {
   res.json({ message: 'Welcome to JuraganKos API' });

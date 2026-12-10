@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const roomController = require('../controllers/roomController');
+const roomController = require('../controllers/KamarController');
 
 // Mengarahkan URL endpoint ke fungsi controller yang sesuai
 router.get('/', roomController.getAllRooms);

@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const paymentController = require('../controllers/paymentController');
+const paymentController = require('../controllers/PembayaranController');
 
 router.get('/', paymentController.getAllPayments);
 router.get('/:id', paymentController.getPaymentById); // Pastikan ini ada
